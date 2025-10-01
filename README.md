@@ -10,7 +10,7 @@
 3. to the right of the : are the values. e.g. "To Kill a Mocking Bird",
 4. created a function() with the method read: e.g. read: function()
 using .this which references the function method read within the console.log()
-5. called the function outside the function. e.g. read();
+5. called the function outside the function. e.g.book. read();
 
 ## Excercise 2 (Constructor Function)
 
