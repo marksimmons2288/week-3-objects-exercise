@@ -41,20 +41,19 @@ function Student(name, grade, subject) {
 
   this.introduce = function() {
  console.log(`Hi, I am ${this.name}, studying ${this.subject} in grade "${this.grade}}"`);
-};
-}
 
+}
   this.finishesSchoolYear = function() {
   if (this.grade < 12) {
       this.grade += 1;
-  if (this.grade === 12) 
+  if (this.grade == 12) 
 console.log(`Congratulations, ${this.name} has graduated!`)
-  };
- }
-
-const Dan = new Student ("Dan", 11, "Math");
-const Jane = new Student ("Jane", 11, "Science");
-const Mary = new Student ("Mary", 7, "English");
+  }
+};
+}
+let Dan = new Student ("Dan", 11, "Math");
+let Jane = new Student ("Jane", 11, "Science");
+let Mary = new Student ("Mary", 7, "English");
 
 Dan.introduce();
 Jane.introduce();
